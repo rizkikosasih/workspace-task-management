@@ -6,8 +6,8 @@ Sistem manajemen proyek dan koordinasi tugas kolaboratif berbasis arsitektur cli
 
 ## Repositori Terkait
 
-- **Backend API:** [backend-task-management](https://github.com/rizkikosasih/backend-task-management)
-- **Frontend SPA:** [frontend-task-management](https://github.com/rizkikosasih/frontend-task-management)
+- **Backend API:** [laravel-task-management](https://github.com/rizkikosasih/laravel-task-management)
+- **Frontend SPA:** [react-task-management](https://github.com/rizkikosasih/react-task-management)
 
 ---
 
@@ -43,7 +43,7 @@ Keterangan: Member lain hanya dapat melihat atau menambahkan komentar apabila te
 ### 1. Menjalankan Backend Service
 
 ```bash
-cd backend
+cd laravel-task-management
 composer install
 cp .env.example .env
 php artisan key:generate
@@ -56,7 +56,7 @@ Backend dapat diakses pada alamat `http://localhost:8101`.
 ### 2. Menjalankan Frontend Application
 
 ```bash
-cd frontend
+cd react-task-management
 npm install
 cp .env.example .env.local
 npm run dev

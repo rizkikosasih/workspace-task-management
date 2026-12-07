@@ -1,5 +1,4 @@
-backend/
-frontend/
+/laravel-task-management/
+/react-task-management/
 
 *.zip
-

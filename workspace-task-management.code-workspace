@@ -1,0 +1,25 @@
+{
+  "folders": [
+    {
+      "name": "Task Management Workspace",
+      "path": ".",
+      "repository": "workspace-task-management"
+    },
+    {
+      "name": "Backend API",
+      "path": "laravel-task-management",
+      "repository": "laravel-task-management"
+    },
+    {
+      "name": "Frontend Web",
+      "path": "react-task-management",
+      "repository": "react-task-management"
+    }
+  ],
+  "settings": {
+    "git.scanRepositories": [
+      "laravel-task-management",
+      "react-task-management"
+    ]
+  }
+}

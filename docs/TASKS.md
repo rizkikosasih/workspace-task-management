@@ -37,7 +37,7 @@ Hierarki Standar Pelacakan Tugas Proyek: Priority -> Sub-Poin -> Item Pekerjaan.
 
 - [ ] **Modul Pengelolaan Pengguna Admin:**
   Membangun endpoint backend dan antarmuka frontend /admin/users untuk melihat daftar pengguna, memodifikasi peran, dan deaktivasi akun.
-- [ ] **Pengelolaan Profil & Kredensial Pengguna Aktif (Self-Service Profile & Password Management):**
+- [x] **Pengelolaan Profil & Kredensial Pengguna Aktif (Self-Service Profile & Password Management):**
   Membangun endpoint PUT /api/auth/profile dan PUT /api/auth/password untuk memodifikasi informasi profil pengguna yang sedang terotentikasi (nama, avatar), melakukan penggantian kata sandi dengan verifikasi kata sandi lama, serta menyediakan mekanisme penyetelan kata sandi awal bagi pengguna yang terdaftar murni via OAuth2 agar memiliki opsi login manual.
 - [ ] **Skema Keanggotaan Proyek (Project Membership):**
   Merancang migrasi tabel pivot project_user untuk mengikat kolaborator per proyek dan mentransformasikan wewenang RBAC global menjadi wewenang kontekstual per proyek.
